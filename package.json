@@ -1,0 +1,19 @@
+{
+  "name": "@beaconhq/node",
+  "version": "1.0.0",
+  "description": "Beacon Node.js SDK — error tracking for Node.js applications",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["index.js", "index.d.ts"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeaconHQDev/beacon-node.git"
+  },
+  "homepage": "https://beaconhq.dev",
+  "bugs": { "url": "https://github.com/BeaconHQDev/beacon-node/issues" },
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
